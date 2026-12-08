@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "ssb-fame-to-python"
-version = "1.0.4"
+version = "1.0.5"
 description = "SSB Fame To Python"
 authors = ["Magnus Kvåle Helliesen <mkh@ssb.no>"]
 license = "MIT"
@@ -9,7 +9,7 @@ homepage = "https://github.com/statisticsnorway/ssb-fame-to-python"
 repository = "https://github.com/statisticsnorway/ssb-fame-to-python"
 documentation = "https://statisticsnorway.github.io/ssb-fame-to-python"
 packages = [{ include = "fython", from = "src" }]
-classifiers = ["Development Status :: 4 - Beta"]
+classifiers = ["Development Status :: 7 - Inactive"]
 
 [tool.poetry.urls]
 Changelog = "https://github.com/statisticsnorway/ssb-fame-to-python/releases"

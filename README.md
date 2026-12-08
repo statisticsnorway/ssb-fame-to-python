@@ -1,3 +1,6 @@
+**⚠️ This project is archived and no longer maintained.**
+Consider using [alternative] instead.
+
 # SSB Fame To Python
 
 [![PyPI](https://img.shields.io/pypi/v/ssb-fame-to-python.svg)][pypi status]
